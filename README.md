@@ -187,7 +187,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
 <div align="center">
 
 
@@ -204,43 +203,6 @@ Focused on Applied AI, Computer Vision, Deep Learning, Large Language Models (LL
 
 </div>
 
-
-
-
-
-
-
-
-
-
-
-<div align="center" style="max-width:800px; margin:auto; text-align:center;">
-
-
-
-
-<h2>
-
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ)
-
-
-
-
-Interested in how systems emerge from simplicity — where structure, logic and limitations turn abstract problems into working systems.
-
-
-
-Focused on calm consistency, disciplined work and continuous improvement across systems, algorithms and machine learning.
-
-
-
-Think deeply. Build with intent.
-
-
-</h2>
-
-
-</div>
 
 
 
