@@ -240,14 +240,6 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
-<h2 align="center">
-  <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS"
-     title="RESUME, CARDFOLIO • Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer - Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL">
-   <b>𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥𝗜𝗡𝗚 • 𝗗𝗔𝗧𝗔 𝗦𝗖𝗜𝗘𝗡𝗖𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦</b>
-  </a>
-</h2>
-
-
 
 <div align="center">
 
@@ -256,6 +248,14 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 </div>
 
 
+
+
+<h2 align="center">
+  <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS"
+     title="RESUME, CARDFOLIO • Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer - Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL">
+   <b>𝗦𝗪𝗘 & 𝗗𝗔𝗧𝗔 𝗦𝗖𝗜𝗘𝗡𝗖𝗘 • 𝗕𝗔𝗖𝗞𝗘𝗡𝗗 𝗦𝗬𝗦𝗧𝗘𝗠𝗦</b>
+  </a>
+</h2>
 
 
 
