@@ -503,7 +503,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/ALLSTATS">
+<a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/9ef5e20a8e6771f298ca8f3f27d54fd913e4dfc2/PORTFOLIO_Mihaela%20Koseva.jpg"
     width="100%"
