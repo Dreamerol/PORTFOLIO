@@ -171,13 +171,17 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+<div align="center">
 
-<h1 align="center">
-  ✅ <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/"
-       title="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer - Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL">
-    <b>𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 • 𝗦𝗪𝗘 ∫ 𝗗𝗔𝗧𝗔 & 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗔𝗜/𝗠𝗟</b>
-  </a>
-</h1>
+# ✅ <a href="https://github.com/Dreamerol/AI-STUDIO" target="_blank">𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 • 𝗔𝗜/𝗠𝗟 • 𝗗𝗔𝗧𝗔</a>
+
+# <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS" target="_blank">𝟯𝟱+ 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 • 𝗔𝗜 & 𝗗𝗮𝘁𝗮 𝗣𝗿𝗼𝗷𝗲𝗰𝘁𝘀</a>
+
+</div>
+
+
+
+
 
 <div align="center">
 
@@ -238,11 +242,12 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
-<div align="center">
-
-# ✅ <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI">𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗦𝗪𝗘 • 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗔𝗜/𝗠𝗟</a>
-
-</div>
+<h1 align="center">
+  ✅ <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/"
+       title="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • AI Engineer - Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL">
+    <b>𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 • 𝗦𝗪𝗘 ∫ 𝗗𝗔𝗧𝗔 & 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗔𝗜/𝗠𝗟</b>
+  </a>
+</h1>
 
 <div align="center">
 
