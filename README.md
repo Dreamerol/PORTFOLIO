@@ -171,69 +171,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<div align="center">
-
-# ✅ <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS" target="_blank">𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 • 𝗔𝗜/𝗠𝗟 • 𝗗𝗔𝗧𝗔</a>
-
-</div>
-
-
-
-<div align="center">
-
-  <h1>
-    <a href="https://www.uni-sofia.bg" target="_blank">𝗙𝗠𝗜, 𝗦𝗼𝗳𝗶𝗮 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆 “𝗦𝘁. 𝗞𝗹𝗶𝗺𝗲𝗻𝘁 𝗢𝗵𝗿𝗶𝗱𝘀𝗸𝗶”</a>
-  </h1>
-
-  <h1>∫ Data → Systems</h1>
-
-</div>
-
-
-
-
-
-
-
-<br>
-
-
-
-
-
-
-
-<div align="center">
-
-
-<h2>
-
-Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
-
-Strong software engineering background in <strong>Python, Java, Clojure, REST APIs, distributed systems, and backend development</strong>. Experienced in algorithm design, functional programming, data processing, and automation, with practical work involving <strong>AI workflows, data pipelines, feature engineering, and production-oriented software components</strong>. Focused on building scalable and maintainable systems through sound engineering principles.<br><br>
-
-Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented AI systems.
-</h2>
-
-</div>
-
-
-
-
-
-
-
-
-
-
-
-<br><br><br>
-
-
-
-
-
-
 
 
 
@@ -390,7 +327,71 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 
 
 
+<br><br><br>
+
+
+
+
+
+
+
+<div align="center">
+
+# ✅ <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS" target="_blank">𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 • 𝗔𝗜/𝗠𝗟 • 𝗗𝗔𝗧𝗔</a>
+
+</div>
+
+
+
+<div align="center">
+
+  <h1>
+    <a href="https://www.uni-sofia.bg" target="_blank">𝗙𝗠𝗜, 𝗦𝗼𝗳𝗶𝗮 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆 “𝗦𝘁. 𝗞𝗹𝗶𝗺𝗲𝗻𝘁 𝗢𝗵𝗿𝗶𝗱𝘀𝗸𝗶”</a>
+  </h1>
+
+  <h1>∫ Data → Systems</h1>
+
+</div>
+
+
+
+
+
+
+
+<br>
+
+
+
+
+
+
+
+<div align="center">
+
+
+<h2>
+
+Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
+
+Strong software engineering background in <strong>Python, Java, Clojure, REST APIs, distributed systems, and backend development</strong>. Experienced in algorithm design, functional programming, data processing, and automation, with practical work involving <strong>AI workflows, data pipelines, feature engineering, and production-oriented software components</strong>. Focused on building scalable and maintainable systems through sound engineering principles.<br><br>
+
+Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented AI systems.
+</h2>
+
+</div>
+
+
+
+
+
+
+
+
+
 <br><br><br><br>
+
+
 
 
 
