@@ -173,7 +173,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 <div align="center">
 
-# ✅ <a href="https://github.com/Dreamerol/AI-STUDIO" target="_blank">𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 • 𝗔𝗜/𝗠𝗟 • 𝗗𝗔𝗧𝗔</a>
+# ✅ <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS" target="_blank">𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 • 𝗔𝗜/𝗠𝗟 • 𝗗𝗔𝗧𝗔</a>
 
 </div>
 
