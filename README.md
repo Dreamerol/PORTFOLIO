@@ -435,10 +435,7 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
-
 <h2 align="center">⭐ Explore repos & star what you find interesting</h2>
-
-
 
 
 <div align="center">
@@ -459,6 +456,9 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 </p>
 
 </div>
+
+
+
 
 
 
