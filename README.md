@@ -268,7 +268,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/math777.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗣𝗛𝗬𝗦𝗜𝗖𝗦 𝗦𝗜𝗠𝗨𝗟𝗔𝗧𝗜𝗢𝗡</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Python · Numerical Modeling · Simulation</span>
+<br><span style="font-size:24px; font-weight:800;">𝗣𝗛𝗬𝗦𝗜𝗖𝗦 𝗦𝗜𝗠𝗨𝗟𝗔𝗧𝗜𝗢𝗡</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Numerical Modeling · Simulation</span>
 </td>
 
 </tr>
