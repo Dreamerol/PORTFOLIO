@@ -372,9 +372,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).</a>
 Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
 
-<p>
-Strong <strong>software engineering background</strong> in Python, Java, Clojure, REST APIs, backend development, and distributed systems. Experience in algorithm design, functional programming, data processing, and automation, with a focus on building efficient, scalable, and maintainable software systems.
-</p><br><br>
+Strong <strong>software engineering background</strong> in Python, Java, Clojure, REST APIs, backend development, and distributed systems. Experience in algorithm design, functional programming, data processing, and automation, with a focus on building efficient, scalable, and maintainable software systems.<br><br>
 
 Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented AI systems.
 </h2>
