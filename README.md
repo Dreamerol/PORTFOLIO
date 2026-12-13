@@ -252,7 +252,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MATH4.JPG"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗣𝗢𝗟𝗬𝗡𝗢𝗠𝗜𝗔𝗟 𝗖𝗔𝗟𝗖𝗨𝗟𝗔𝗧𝗢𝗥</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">C++ · Algorithms · Polynomial Arithmetic</span>
+<br><span style="font-size:24px; font-weight:800;">𝗣𝗢𝗟𝗬𝗡𝗢𝗠𝗜𝗔𝗟 𝗖𝗔𝗟𝗖𝗨𝗟𝗔𝗧𝗢𝗥</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">C++ · Algorithms</span>
 </td>
 
 <td align="center" width="360" style="padding:10px;">
