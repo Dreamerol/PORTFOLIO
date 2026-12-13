@@ -216,7 +216,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZZZZZZZZZNNNNN777.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Python · TensorFlow · Neural Networks</span>
+<br><span style="font-size:24px; font-weight:800;">𝗡𝗘𝗨𝗥𝗔𝗟 𝗡𝗘𝗧𝗪𝗢𝗥𝗞𝗦</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">TensorFlow · Neural Networks</span>
 </td>
 
 <td align="center" width="360" style="padding:10px;">
@@ -224,7 +224,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/!!!_Numericalanalysis.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗡𝗨𝗠𝗘𝗥𝗜𝗖𝗔𝗟 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Python · Numerical Methods · Interpolation</span>
+<br><span style="font-size:24px; font-weight:800;">𝗡𝗨𝗠𝗘𝗥𝗜𝗖𝗔𝗟 𝗔𝗡𝗔𝗟𝗬𝗦𝗜𝗦</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Numerical Methods · Interpolation</span>
 </td>
 
 <td align="center" width="360" style="padding:10px;">
@@ -232,7 +232,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZZZZZZZZZZZZPROFIT7777.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
-<br><span style="font-size:24px; font-weight:800;">𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Machine Learning · Data Analysis · Python</span>
+<br><span style="font-size:24px; font-weight:800;">𝗣𝗥𝗢𝗙𝗜𝗧 𝗣𝗥𝗘𝗗𝗜𝗖𝗧𝗢𝗥</span><br><span style="font-size:15px; font-weight:600; opacity:0.75;">Machine Learning · Data Analysis</span>
 </td>
 
 </tr>
