@@ -424,9 +424,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
-
-
 <div align="center">
 
 # ✅ [𝗙𝗘𝗔𝗧𝗨𝗥𝗘𝗗 𝗣𝗥𝗢𝗝𝗘𝗖𝗧𝗦](https://github.com/Dreamerol/RESUME)
@@ -456,14 +453,45 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
+<br><br><br><br>
+
+
+
+
+
+<h1 align="center">
+  🌙 <a href="https://github.com/Dreamerol/DREAMEROL-SYNC"
+     title="GitHub Fork Synchronization Center — DREAMEROL SYNC">
+    <b>𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖</b>
+  </a>
+</h1>
+
+
+
+
+<div align="center">
+
+<a href="https://github.com/Dreamerol/DREAMEROL-SYNC">
+  <img
+    src="https://raw.githubusercontent.com/Dreamerol/DREAMEROL-SYNC/195b7c6ae98367453751f5a6593f9b6f359c9e3e/assets/dreamerol-sync-hero.png"
+    width="100%"
+    alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia "
+  />
+</a>
+
+</div>
+
+
+
+
+
+
 
 
 
 
 
 <br><br><br><br>
-
-
 
 
 
