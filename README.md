@@ -451,9 +451,9 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
   </a>
 </h1>
 
-<h1 align="center">
+<h2 align="center">
   <a>GitHub Automation · Fork Sync</a>
-</h1>
+</h2>
 
 
 
