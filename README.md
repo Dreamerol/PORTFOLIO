@@ -360,11 +360,20 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 <div align="center">
 
 <h2>
-Sofia University (Софийски университет) • SMG (СМГ) • FMI Mathematics Competition Laureate: Exam-free Admission (2024) • <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard - Globally #2 <br>(S+, 930/1000, Dec 2026)</a> • <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a><br><br>
+
+
+
+<div align="center">
+
+<h2>
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ) • FMI Mathematics Competition Laureate — Exam-free Admission (2024) • AI / Machine Learning Engineer • <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard — Globally #2 (S+, 930/1000, Dec 2026)</a> • <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a><br><br>
 Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>Strong software engineering background in <strong>Python, Java, Clojure, REST APIs, distributed systems, and backend development</strong>. Experienced in algorithm design, functional programming, data processing, and automation, with practical work involving <strong>AI workflows, data pipelines, feature engineering, and production-oriented software components</strong>. Focused on building scalable and maintainable systems through sound engineering principles.<br><br>
-Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented AI systems.
+Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented systems.
 </h2>
+
 </div>
+
+
 
 
 
