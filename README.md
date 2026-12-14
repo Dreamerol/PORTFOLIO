@@ -371,7 +371,7 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
-<h3 align="center">⭐ Explore repositories & star favorites</h3>
+<h2 align="center">⭐ Explore repositories & star favorites</h2>
 
 
 <div align="center">
