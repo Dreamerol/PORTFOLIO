@@ -6,7 +6,7 @@
 
 <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI">
   <img 
-    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/c73e8c3d4fcb13e8627bde37a7f4b45b53e02e7c/MIHAELA%20KOSEVA-GITHUB-AI.png"
+    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/df791ef4d98887487be5653c4bbcc45842a33257/MIHAELA%20KOSEVA-GITHUB-Portfolio.jpg"
     width="100%"
     alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia" />
 </a>
