@@ -368,45 +368,6 @@ Interested in Applied AI, Large Language Models (LLMs), Retrieval-Augmented Gene
 
 
 
-
-
-
-
-<h2 align="center">⭐ Explore repos & star favorites</h2>
-
-
-<div align="center">
-
-<p style="font-size:10px; line-height:1.8; letter-spacing:0.2px;">
-
-Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol
-
-</p>
-
-<p style="font-size:10px; opacity:0.7;">
-© 2026 Mihaela Koseva (Михаела Косева) • Софийски университет • Original portfolio design.
-</p>
-
-<p style="font-size:10px; opacity:0.7;">
-🔗 Explore on GitHub:
-<a href="https://github.com/Dreamerol">Mihaela Koseva • AI Engineer • Applied ML • Dreamerol</a>
-</p>
-
-</div>
-
-
-
-
-
-
-
-<br><br><br>
-
-
-
-
-
-
 <h1 align="center">
   🌙 <a href="https://github.com/Dreamerol/DREAMEROL-SYNC"
      title="GitHub Fork Synchronization Center — DREAMEROL SYNC">
@@ -442,6 +403,42 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 <br><br><br><br>
+
+
+
+
+
+
+
+<h2 align="center">⭐ Explore repos & star favorites</h2>
+
+
+<div align="center">
+
+<p style="font-size:10px; line-height:1.8; letter-spacing:0.2px;">
+
+Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol
+
+</p>
+
+<p style="font-size:10px; opacity:0.7;">
+© 2026 Mihaela Koseva (Михаела Косева) • Софийски университет • Original portfolio design.
+</p>
+
+<p style="font-size:10px; opacity:0.7;">
+🔗 Explore on GitHub:
+<a href="https://github.com/Dreamerol">Mihaela Koseva • AI Engineer • Applied ML • Dreamerol</a>
+</p>
+
+</div>
+
+
+
+
+
+
+<br><br><br><br>
+
 
 
 
