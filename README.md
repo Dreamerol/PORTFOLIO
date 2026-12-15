@@ -7,7 +7,7 @@
 
 <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI">
   <img 
-    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/df791ef4d98887487be5653c4bbcc45842a33257/MIHAELA%20KOSEVA-GITHUB-Portfolio.jpg"
+    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/13ec9b2cfce677ef1a75a70fb943a9bcbe21012e/MIHAELA%20KOSEVA-GITHUB.jpg"
     width="100%" decoding="async" fetchpriority="high" alt="" />
 </a>
 
