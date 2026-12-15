@@ -369,8 +369,10 @@ Interested in Applied AI, Large Language Models (LLMs), Retrieval-Augmented Gene
 </h1>
 
 <h2 align="center">
-  <span>GitHub Automation · Fork Sync</span>
+  <span>GitHub Automation App · Fork Sync · GitHub API</span>
 </h2>
+
+
 
 
 
