@@ -140,12 +140,8 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br><br>
 
-
-
-
-
+<br><br><br>
 
 
 
@@ -282,11 +278,7 @@ width="320" height="220">
 
 
 
-
-
-
 <br><br><br>
-
 
 
 
@@ -339,7 +331,6 @@ width="320" height="220">
 </a>
 
 </div>
-
 
 
 
