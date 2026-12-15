@@ -338,7 +338,7 @@ width="320" height="220">
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -402,7 +402,7 @@ Interested in Applied AI, Large Language Models (LLMs), Retrieval-Augmented Gene
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -437,7 +437,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
