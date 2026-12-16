@@ -268,7 +268,6 @@ width="320" height="220" alt="ML data analysis project" decoding="async">
 
 
 
----
 
 
 
@@ -360,9 +359,6 @@ Interested in Applied AI, Large Language Models (LLMs), Retrieval-Augmented Gene
 
 
 
-
-
-
 <h1 align="center">
   🌙 <a href="https://github.com/Dreamerol/DREAMEROL-SYNC"
  aria-label="Dreamerol Sync project - Mihaela Koseva">
@@ -398,7 +394,7 @@ Interested in Applied AI, Large Language Models (LLMs), Retrieval-Augmented Gene
 
 
 
-<br>
+<br><br>
 
 
 
