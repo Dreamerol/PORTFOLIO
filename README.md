@@ -127,7 +127,7 @@ width="100%" alt="" decoding="async" />
 
 
 
-<br><br><br>
+<br><br>
 
 
 
@@ -263,7 +263,7 @@ width="320" height="220" alt="ML data analysis project" decoding="async">
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -391,7 +391,9 @@ Interested in Applied AI, Large Language Models (LLMs), Retrieval-Augmented Gene
 
 <br>
 <br>
-<br>
+
+
+
 
 
 <h2 align="center">⭐ Explore repos & star favorites</h2>
