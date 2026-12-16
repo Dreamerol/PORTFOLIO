@@ -325,10 +325,35 @@ width="320" height="220" alt="ML data analysis project" decoding="async">
 
 
 
+
+
+
+
 <div align="center">
 
 <h2>
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ).
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ) • FMI Mathematics Competition Laureate: Exam-free Admission (2024) • AI / Machine Learning Engineer • <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard - Globally #2 (S+, 930/1000, Dec 2026)</a> • <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient</a><br><br>
+Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
+Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG), with a focus on combining strong mathematical foundations, machine learning, and software engineering to build intelligent systems.
+</h2>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<div align="center">
+
+<h2>
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ) • FMI Mathematics Competition Laureate: Exam-free Admission (2024) • AI / Machine Learning Engineer • <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard - Globally #2 (S+, 930/1000, Dec 2026)</a> • <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient</a>
 Strong software engineering background in <strong>Python, Java, Clojure, REST APIs, distributed systems, and backend development</strong>, with expertise in algorithm design, functional programming, data processing, and automation.<br><br>
 Specialized in <strong>Artificial Intelligence, Computer Vision, and Deep Learning</strong>, with industry experience in designing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Proficient in CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation, with practical experience in embedded AI applications.<br><br>
 Interested in Applied AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Computer Vision, Deep Learning, and AI Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented AI systems.
