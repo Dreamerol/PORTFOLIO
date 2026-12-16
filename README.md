@@ -328,8 +328,6 @@ width="320" height="220" alt="ML data analysis project" decoding="async">
 
 
 
-
-
 <div align="center">
 
 <h2>
@@ -339,7 +337,6 @@ Interested in Applied AI, Large Language Models (LLMs), Retrieval-Augmented Gene
 </h2>
 
 </div>
-
 
 
 
