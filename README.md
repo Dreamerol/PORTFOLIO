@@ -391,6 +391,23 @@ Interested in Applied AI, Large Language Models (LLMs), Retrieval-Augmented Gene
 
 
 
+<br>
+
+
+
+<div align="center">
+
+<a href="https://github.com/Dreamerol/DREAMEROL-SYNC" aria-label="Dreamerol Sync project - Mihaela Koseva">
+  <img
+    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/e474786e835551f11ae521e28a082d23655a1aed/Dreamerol-SYNC.jpg"
+    width="100%" alt=""
+   decoding="async" />
+</a>
+
+</div>
+
+
+
 
 
 
