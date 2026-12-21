@@ -3,16 +3,16 @@
 
 
 
+
 <div align="center">
 
 <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI">
   <img 
-    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/13ec9b2cfce677ef1a75a70fb943a9bcbe21012e/MIHAELA%20KOSEVA-GITHUB.jpg"
-    width="100%" decoding="async" fetchpriority="high" alt="" />
+    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/Mihaela%20Koseva%20-%20HEAD.jpg"
+    width="100%" decoding="async" fetchpriority="high" alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски университет) • SMG (СМГ) • Sofia • GitHub: Dreamerol • github.com/Dreamerol • LinkedIn: Mihaela Koseva • Software Engineering • AI Engineer • Applied Machine Learning • Data Science • Python • C++ • Java • SQL • Mihaela Koseva (Михаела Косева)" />
 </a>
 
 </div>
-
 
 
 
