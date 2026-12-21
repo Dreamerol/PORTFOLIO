@@ -45,12 +45,6 @@ width="100%" alt="" decoding="async" />
 
 
 
-<br>
-
-
-
-
-
 
 <div align="center">
 
@@ -118,13 +112,7 @@ width="100%" alt="" decoding="async" />
 </table>
 
 
-
-
 </div>
-
-
-
-
 
 
 
