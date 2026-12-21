@@ -24,8 +24,6 @@
 
 
 
-
-
 <div align="center">
 
 <a href="https://github.com/Dreamerol/CARDFOLIO" aria-label="Cardfolio repositories - Mihaela Koseva">
